@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=0A7F67&label=VISITORS" />
+  <img src="https://komarev.com/ghpvc/?username=AdamsBahloul&style=flat-square&color=0A7F67&label=VISITORS" />
 </p>
 
 <br/>
