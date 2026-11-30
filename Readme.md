@@ -6,7 +6,7 @@
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="./BannerB.png"
+    srcset="./BannerW.png"
   />
   <img
     src="./BannerW.png"
