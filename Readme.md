@@ -136,18 +136,17 @@ I believe good engineering is about more than making something work. It's about 
 
 ---
 
+
 <h2>04 &nbsp; / &nbsp; SELECTED WORKS</h2>
 
-A selection of engineering explorations, independent projects, and technical experiments.
+<p>A selection of engineering explorations, independent projects, and technical experiments.</p>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <p><strong>01 / NEUROBOT</strong></p>
       <h3>Brain signals. Intelligent control.</h3>
-      An experimental brain-computer interface translating recorded EEG activity into commands for a simulated robotic system.
-
-      <br/><br/>
+      <p>An experimental brain-computer interface translating recorded EEG activity into commands for a simulated robotic system.</p>
       <strong>CORE WORK</strong>
       <ul>
         <li>EEG preprocessing and feature extraction</li>
@@ -156,14 +155,12 @@ A selection of engineering explorations, independent projects, and technical exp
         <li>Raspberry Pi inference architecture</li>
         <li>Independent command validation</li>
       </ul>
-      <code>Python · MNE · CSP · LDA · Raspberry Pi</code>
+      <p><code>Python · MNE · CSP · LDA · Raspberry Pi</code></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>02 / LUMAFLUX</strong></p>
       <h3>Visualizing the invisible.</h3>
-      An interactive scientific computing environment for constructing geometries and exploring electromagnetic field simulations.
-
-      <br/><br/>
+      <p>An interactive scientific computing environment for constructing geometries and exploring electromagnetic field simulations.</p>
       <strong>CORE WORK</strong>
       <ul>
         <li>Interactive geometry construction</li>
@@ -172,16 +169,14 @@ A selection of engineering explorations, independent projects, and technical exp
         <li>OpenGL visualization</li>
         <li>Modular simulation architecture</li>
       </ul>
-      <code>C++ · Python · Qt · OpenGL · CMake</code>
+      <p><code>C++ · Python · Qt · OpenGL · CMake</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>03 / HOMEMESH</strong></p>
       <h3>A connected world, intelligently managed.</h3>
-      A Linux-based smart-home gateway concept designed to integrate and coordinate connected devices through a modular architecture.
-
-      <br/><br/>
+      <p>A Linux-based smart-home gateway concept designed to integrate and coordinate connected devices through a modular architecture.</p>
       <strong>CORE WORK</strong>
       <ul>
         <li>IoT device integration</li>
@@ -189,14 +184,12 @@ A selection of engineering explorations, independent projects, and technical exp
         <li>Device monitoring</li>
         <li>Automation infrastructure</li>
       </ul>
-      <code>Linux · C++ · Python · MQTT</code>
+      <p><code>Linux · C++ · Python · MQTT</code></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>04 / EMBEDDEDOS</strong></p>
       <h3>Closer to the machine.</h3>
-      A systems programming project exploring the fundamentals of operating systems and low-level hardware interaction.
-
-      <br/><br/>
+      <p>A systems programming project exploring operating system fundamentals and low-level hardware interaction.</p>
       <strong>CORE WORK</strong>
       <ul>
         <li>Kernel architecture</li>
@@ -204,16 +197,14 @@ A selection of engineering explorations, independent projects, and technical exp
         <li>Hardware abstraction</li>
         <li>Low-level programming</li>
       </ul>
-      <code>C · Assembly · Computer Architecture</code>
+      <p><code>C · Assembly · Computer Architecture</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p><strong>05 / GESTUREFLIGHT</strong></p>
       <h3>Human gestures. Machine response.</h3>
-      An experimental computer vision system exploring gesture-based interaction and wireless drone control.
-
-      <br/><br/>
+      <p>An experimental computer vision system exploring gesture-based interaction and wireless drone control.</p>
       <strong>CORE WORK</strong>
       <ul>
         <li>Hand gesture recognition</li>
@@ -221,14 +212,12 @@ A selection of engineering explorations, independent projects, and technical exp
         <li>Gesture-to-command mapping</li>
         <li>Wireless control integration</li>
       </ul>
-      <code>Python · OpenCV · NumPy</code>
+      <p><code>Python · OpenCV · NumPy</code></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>06 / SIGNALLAB</strong></p>
       <h3>Understanding signals through computation.</h3>
-      A digital signal processing environment exploring acquisition, filtering, mathematical analysis, and data visualization.
-
-      <br/><br/>
+      <p>A digital signal processing environment exploring acquisition, filtering, mathematical analysis, and data visualization.</p>
       <strong>CORE WORK</strong>
       <ul>
         <li>Digital filtering</li>
@@ -236,12 +225,10 @@ A selection of engineering explorations, independent projects, and technical exp
         <li>Signal visualization</li>
         <li>Numerical experimentation</li>
       </ul>
-      <code>Python · NumPy · SciPy · Matplotlib</code>
+      <p><code>Python · NumPy · SciPy · Matplotlib</code></p>
     </td>
   </tr>
 </table>
-
-<br/>
 
 ---
 
