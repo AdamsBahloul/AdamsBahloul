@@ -2,14 +2,14 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="./Banner.png"
+    srcset="./BannerB.png"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="./BannerDark.png"
+    srcset="./BannerB.png"
   />
   <img
-    src="./Banner.png"
+    src="./BannerB.png"
     alt="Banner"
   />
 </picture>
