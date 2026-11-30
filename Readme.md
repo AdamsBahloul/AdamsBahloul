@@ -21,9 +21,9 @@
 
 <p align="center">
   <a href="https://adambahloul.me"><img src="https://img.shields.io/badge/PORTFOLIO-0A7F67?style=flat-square" /></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-181818?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/CONTACT-181818?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GITHUB-181818?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/bahloul-adam/"><img src="https://img.shields.io/badge/LINKEDIN-181818?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:adamsbahloul@gmail.com"><img src="https://img.shields.io/badge/CONTACT-181818?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/AdamsBahloul"><img src="https://img.shields.io/badge/GITHUB-181818?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -301,7 +301,7 @@ Currently focused on:
 </p>
 
 <p align="center">
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:adamsbahloul@gmail.com">
     <img src="https://img.shields.io/badge/GET%20IN%20TOUCH-0A7F67?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/">
